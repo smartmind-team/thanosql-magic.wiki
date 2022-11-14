@@ -13,7 +13,7 @@ def split_string_to_query_list(s: str) -> list:
     return list(filter(None, map(lambda x: x.strip(), s.split(";"))))
 ```
 
-1. `parse.py` 에서 SQL문에 들어가 있는 파이썬 변수를 변환해주는 function
+2. `parse.py` 에서 SQL문에 들어가 있는 파이썬 변수를 변환해주는 function
 a. only detecting '=' sign
 ```python
 def convert_local_ns(query_string, local_ns) -> str:
