@@ -35,7 +35,7 @@ def convert_local_ns(query_string, local_ns) -> str:
     return query_string
 ```
 
-b. detecting both '=' and 'FROM'
+b. detecting both '=' and 'FROM' signs
 ```python
 def convert_local_ns(query_string, local_ns) -> str:
     # remove local_ns items with ModuleType
